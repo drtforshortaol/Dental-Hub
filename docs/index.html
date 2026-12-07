@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f6">
+  <title>Dental Hub</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #f5f7f6;
+      color: #173331;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 62rem; margin: auto; padding: clamp(1.25rem, 5vw, 3rem); }
+    header { border-bottom: 1px solid #baccc8; padding-bottom: 1.2rem; }
+    h1 { margin: 0; font-size: clamp(2.3rem, 6vw, 3.75rem); letter-spacing: -.045em; }
+    h2 { font-size: 1.25rem; margin: 1.7rem 0 .8rem; }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+      gap: .65rem;
+    }
+    li > a, li > div {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 5rem;
+      height: 100%;
+      padding: .8rem 1rem;
+      border: 1px solid #bdccc8;
+      border-radius: .65rem;
+      background: #fff;
+    }
+    li > a { background: #125953; border-color: #125953; color: #fff; text-decoration: none; }
+    li > a:hover { background: #0b443f; }
+    a:focus-visible { outline: 3px solid #a5530b; outline-offset: 3px; }
+    .name { font-size: 1.07rem; font-weight: 700; }
+    a .name { text-decoration: underline; text-underline-offset: .2em; }
+    .status { font-size: .88rem; margin-top: .25rem; color: #476461; }
+    a .status { color: #e1f4ef; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><h1>Dental Hub</h1></header>
+
+    <section aria-labelledby="tools">
+      <h2 id="tools">Dental Tools</h2>
+      <ul>
+        <li><a href="https://takenaga-dental-referral-assistant.drtforshort.chatgpt.site"><span class="name">Specialist Referral Assistant</span><span class="status">Site access required</span></a></li>
+        <li><a href="https://dental-task-response-assistant.drtforshort.chatgpt.site"><span class="name">Dental Task Response Assistant</span><span class="status">Site access required</span></a></li>
+        <li><a href="https://voice-perio-charting.drtforshort.chatgpt.site"><span class="name">Voice Periodontal Charting</span><span class="status">Site access required</span></a></li>
+        <li><div><span class="name">Dental Scheduling Guide</span><span class="status">Launch link pending</span></div></li>
+        <li><div><span class="name">Patient Communication (CCC)</span><span class="status">Launch link pending</span></div></li>
+        <li><div><span class="name">Pearl AI Diagnostic Review</span><span class="status">Launch link pending</span></div></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="documentation">
+      <h2 id="documentation">Dental Documentation</h2>
+      <ul>
+        <li><a href="https://chatgpt.com/g/g-p-6b16ef0d8f7c8191a9e4f10f95fc18dc/project"><span class="name">Operative Notes for Assistants</span><span class="status">Invite-only ChatGPT project</span></a></li>
+        <li><a href="https://chatgpt.com/plugins/plugin_ad74e6f1c80881918500adf07aae4cea"><span class="name">Operative Notes for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
+        <li><div><span class="name">Comprehensive Exam</span><span class="status">Plugin migration pending</span></div></li>
+        <li><div><span class="name">Emergency Notes</span><span class="status">Plugin migration pending</span></div></li>
+        <li><a href="https://chatgpt.com/plugins/plugin_cfb40a3b065c8191a032cff220e14195"><span class="name">Ortho Note for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
+        <li><div><span class="name">Note Assembler</span><span class="status">Plugin migration pending</span></div></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
