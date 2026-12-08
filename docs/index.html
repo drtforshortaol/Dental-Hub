@@ -45,13 +45,29 @@
     a .name { text-decoration: underline; text-underline-offset: .2em; }
     .status { font-size: .88rem; margin-top: .25rem; color: #476461; }
     a .status { color: #e1f4ef; }
+    .doctor-documentation { margin-top: .85rem; }
+    .doctor-documentation > summary {
+      width: fit-content;
+      padding: .75rem 1rem;
+      border: 1px solid #bdccc8;
+      border-radius: .65rem;
+      background: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .doctor-documentation > summary:hover { background: #eaf3f0; }
+    .doctor-documentation > summary:focus-visible {
+      outline: 3px solid #a5530b;
+      outline-offset: 3px;
+    }
+    .doctor-documentation > ul { margin-top: .65rem; }
   </style>
 </head>
 <body>
   <main>
     <header>
       <h1>Dental Hub</h1>
-      <p class="release">Version 1.0.6 · Last updated <time datetime="2026-12-08">December 8, 2026</time></p>
+      <p class="release">Version 1.0.7 · Last updated <time datetime="2026-12-08">December 8, 2026</time></p>
     </header>
 
     <section aria-labelledby="tools">
@@ -70,17 +86,22 @@
       <h2 id="documentation">Dental Documentation</h2>
       <ul>
         <li><a href="https://chatgpt.com/g/g-p-6b16ef0d8f7c8191a9e4f10f95fc18dc/project"><span class="name">Operative Notes for Assistants</span><span class="status">Invite-only ChatGPT project</span></a></li>
-        <li><a href="https://chatgpt.com/plugins/plugin_ad74e6f1c80881918500adf07aae4cea"><span class="name">Operative Notes for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
         <li><a href="https://chatgpt.com/g/g-p-6b1761ef23908191960f3d648ae90401/project"><span class="name">Comprehensive Exam for Assistants</span><span class="status">Invite-only ChatGPT project</span></a></li>
-        <li><a href="https://chatgpt.com/plugins/plugins_6b17511427bc8191abf3cf485d139fc3"><span class="name">Comprehensive Exam for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
         <li><a href="https://chatgpt.com/g/g-p-6b176a2071588191b0788e9fe8ae4ae3/project"><span class="name">Emergency Notes for Assistants</span><span class="status">Invite-only ChatGPT project</span></a></li>
-        <li><a href="https://chatgpt.com/plugins/plugins_6b1769e4da5c819193dadcc57516eea9"><span class="name">Emergency Notes for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
         <li><a href="https://chatgpt.com/g/g-p-6b1838dc212c819197a04303542d866f/project"><span class="name">Endodontic Note for Assistants</span><span class="status">Invite-only ChatGPT project</span></a></li>
-        <li><a href="https://chatgpt.com/plugins/plugins_6b18346254208191ba0d0bec8b24d830"><span class="name">Endodontic Note for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
         <li><a href="https://chatgpt.com/g/g-p-6b16ffdf8fc8819196274fad3b768bfa/project"><span class="name">Ortho Note for Assistants</span><span class="status">ChatGPT project access required</span></a></li>
-        <li><a href="https://chatgpt.com/plugins/plugin_cfb40a3b065c8191a032cff220e14195"><span class="name">Ortho Note for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
         <li><div><span class="name">Note Assembler</span><span class="status">Plugin migration pending</span></div></li>
       </ul>
+      <details class="doctor-documentation">
+        <summary>Doctor documentation</summary>
+        <ul>
+          <li><a href="https://chatgpt.com/plugins/plugin_ad74e6f1c80881918500adf07aae4cea"><span class="name">Operative Notes for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
+          <li><a href="https://chatgpt.com/plugins/plugins_6b17511427bc8191abf3cf485d139fc3"><span class="name">Comprehensive Exam for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
+          <li><a href="https://chatgpt.com/plugins/plugins_6b1769e4da5c819193dadcc57516eea9"><span class="name">Emergency Notes for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
+          <li><a href="https://chatgpt.com/plugins/plugins_6b18346254208191ba0d0bec8b24d830"><span class="name">Endodontic Note for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
+          <li><a href="https://chatgpt.com/plugins/plugin_cfb40a3b065c8191a032cff220e14195"><span class="name">Ortho Note for Doctor</span><span class="status">Private ChatGPT plugin</span></a></li>
+        </ul>
+      </details>
     </section>
   </main>
 </body>
