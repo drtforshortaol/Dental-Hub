@@ -61,13 +61,16 @@
       outline-offset: 3px;
     }
     .doctor-documentation > ul { margin-top: .65rem; }
+    #refresh-hub { font: inherit; font-weight: 700; padding: .65rem 1rem; border: 1px solid #125953; border-radius: .65rem; background: white; color: #125953; cursor: pointer; }
   </style>
 </head>
 <body>
   <main>
     <header>
       <h1>Dental Hub</h1>
-      <p class="release">Version 1.0.12 · Last updated <time datetime="2026-12-08">December 8, 2026</time></p>
+      <p class="release">Version 1.0.13 · Last updated <time datetime="2026-12-09">December 9, 2026</time></p>
+      <p><button id="refresh-hub" type="button">Check for Updates</button></p>
+      <p class="release">Updates reload this launcher from its published address. Individual tools manage their own updates and access.</p>
     </header>
 
     <section aria-labelledby="tools">
@@ -107,5 +110,12 @@
       </details>
     </section>
   </main>
+  <script>
+    document.getElementById("refresh-hub").addEventListener("click", () => {
+      const url = new URL(location.href);
+      url.searchParams.set("refresh", Date.now().toString());
+      location.replace(url.href);
+    });
+  </script>
 </body>
 </html>
